@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PythonCodeInterpreterApp/PythonCodeInterpreterApp.csproj" />
+  <Project Path="PythonInterpreterPlugin/PythonInterpreterPlugin.csproj" />
+  <Project Path="UnitTests_PythonCodeInterpreterToolForAutomatedChartCreationUsingLLM/UnitTests_PythonCodeInterpreterToolForAutomatedChartCreationUsingLLM.csproj" />
+</Solution>
